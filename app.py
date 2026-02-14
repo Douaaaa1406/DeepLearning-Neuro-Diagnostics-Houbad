@@ -71,7 +71,7 @@ st.markdown("""
 def load_neuro_model():
     model_path = 'brain_tumor_model_v5_classes.keras'
     # ID du fichier sur Drive (Assurez-vous qu'il est en mode "Public")
-    file_id = '1RW2S9NE425t1Q5unEZVswO1-JH9QevPr' 
+    file_id = '1Sn5JMN8Xt3s1Fud6oGERollhC1s8e-UX' 
     url = f'https://drive.google.com/uc?id={file_id}'
     
     if not os.path.exists(model_path):
