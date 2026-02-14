@@ -142,9 +142,8 @@ if uploaded_file is not None:
         # Prédiction
         with st.spinner("L'IA examine les tissus..."):
             preds = model.predict(img_array)[0]
-        
-        # Classes (Ordre alphabétique Keras)
-        classes = ['Gliome', 'Méningiome', 'Pas de tumeur', 'Pituitaire', 'Image Invalide']
+       # L'ordre exact dicté par ton entraînement Colab :
+classes = ['Image Invalide', 'Gliome', 'Méningiome', 'Pas de tumeur', 'Pituitaire']
         idx = np.argmax(preds)
         resultat = classes[idx]
         confiance = preds[idx] * 100
